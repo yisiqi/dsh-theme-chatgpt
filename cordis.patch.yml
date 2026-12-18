@@ -1,0 +1,14 @@
+# dsh-theme-chatgpt bundle layer.
+#
+# The shipped sidebar owns the single `sidebar` slot and declares its child
+# slots. One registration cannot add a second declaration for the same child
+# slots, so this bundle temporarily disables the shipped sidebar and supplies
+# its own shell while the bundle is enabled. Disabling the bundle removes this
+# layer and restores the shipped sidebar.
+- id: ui-sidebar
+  disabled: true
+
+- insert:
+    - id: theme-chatgpt
+      name: dsh-theme-chatgpt
+      config: {}
