@@ -326,8 +326,11 @@ html[data-platform] .dshds-tooltip {
   overflow: hidden;
   border-radius: var(--dsw-radius-md, 12px) 0 0 var(--dsw-radius-md, 12px);
   color: var(--dsw-alias-label-primary);
-  /* Session list sheet: white at 32% opacity. */
+  /* Session list sheet: white at 32% in light themes, black at 32% in dark. */
   background: rgb(255 255 255 / 32%);
+}
+body[data-ds-dark-theme] .dshds-panel {
+  background: rgb(0 0 0 / 32%);
 }
 /* Extra breathing room below the window-chrome controls. The rail itself
    stays put; only the workspace/Session sheet shifts down. */

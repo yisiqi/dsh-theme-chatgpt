@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "ChatGPT theme",
-    "description": "ChatGPT-style theme for DeepSeek Harness: a two-tier left sidebar with a primary icon rail beside the Workspace and Session list. The session list uses a white 32% tint, defaults to 280px and remembers dragged widths, with window drag regions and rounded collapsed corners."
+    "description": "ChatGPT-style theme for DeepSeek Harness: a two-tier left sidebar with a primary icon rail beside the Workspace and Session list. The session list uses a 32% translucent fill — white in light themes and black in dark themes — defaults to 280px and remembers dragged widths, with window drag regions and rounded collapsed corners."
   }
 }

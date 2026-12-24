@@ -157,7 +157,7 @@ html[data-platform='darwin'] body[data-ds-dark-theme] {
 }
 ```
 
-会话列表白纸用固定值 `rgb(255 255 255 / 32%)`，不随主题切换——这是用户明确指定的（原宿主的深/浅主题变量不再用于此处）。
+会话列表纸面的不透明度固定为 32%，底色随主题切换：浅色用 `rgb(255 255 255 / 32%)`，暗色由 `body[data-ds-dark-theme] .dshds-panel` 覆盖为 `rgb(0 0 0 / 32%)`（宿主的暗色主题标记在 `body` 上，由 `dsh-client-ui-theme` 的 `boot-theme.ts` 写入）。不再引用宿主的深/浅主题变量，以免透明度被宿主值带偏。
 
 ### 4.4 z-index 与层叠
 
